@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Editkaro.in - Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Hero Section -->
+  <section class="hero">
+    <video autoplay muted loop class="hero-video">
+      <source src="videos/intro.mp4" type="video/mp4">
+    </video>
+    <div class="hero-overlay">
+      <h1>Editkaro.in</h1>
+      <p>Social Media Marketing & Video Editing Agency</p>
+    </div>
+  </section>
+
+  <!-- Filter Buttons -->
+  <nav class="filters">
+    <button data-filter="all">All</button>
+    <button data-filter="short">Short-form</button>
+    <button data-filter="long">Long-form</button>
+    <button data-filter="gaming">Gaming</button>
+    <button data-filter="football">Football</button>
+    <button data-filter="ecommerce">eCommerce Ads</button>
+    <button data-filter="documentary">Documentary</button>
+    <button data-filter="color">Color Grading</button>
+    <button data-filter="anime">Anime</button>
+    <button data-filter="ads">Ads</button>
+  </nav>
+
+  <!-- Portfolio Grid -->
+  <section class="portfolio">
+    <div class="video-card" data-category="short">
+      <video src="videos/short1.mp4"></video>
+      <h3>Short-form Video</h3>
+    </div>
+    <div class="video-card" data-category="long">
+      <video src="videos/long1.mp4"></video>
+      <h3>Long-form Video</h3>
+    </div>
+    <div class="video-card" data-category="gaming">
+      <video src="videos/gaming1.mp4"></video>
+      <h3>Gaming Edit</h3>
+    </div>
+    <div class="video-card" data-category="football">
+      <video src="videos/football1.mp4"></video>
+      <h3>Football Edit</h3>
+    </div>
+    <div class="video-card" data-category="ecommerce">
+      <video src="videos/ecommerce1.mp4"></video>
+      <h3>eCommerce Ad</h3>
+    </div>
+    <div class="video-card" data-category="documentary">
+      <video src="videos/documentary1.mp4"></video>
+      <h3>Documentary Style</h3>
+    </div>
+    <div class="video-card" data-category="color">
+      <video src="videos/color1.mp4"></video>
+      <h3>Color Grading</h3>
+    </div>
+    <div class="video-card" data-category="anime">
+      <video src="videos/anime1.mp4"></video>
+      <h3>Anime Edit</h3>
+    </div>
+    <div class="video-card" data-category="ads">
+      <video src="videos/ad1.mp4"></video>
+      <h3>Advertisement</h3>
+    </div>
+  </section>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox" class="lightbox">
+    <span class="close">&times;</span>
+    <video id="lightbox-video" controls></video>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 Editkaro.in | Designed with ❤️</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
